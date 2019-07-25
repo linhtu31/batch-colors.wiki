@@ -1,6 +1,8 @@
 **[Master batch](https://europlas.com.vn/filler-masterbatch/)** is recently applied in many fields of medical technology: syringes, seawater bottles, ... These are products which only need only a small amount of **master batch**. To get a better understanding of this issue, please read EuP to the end of the post!
 
+
 ![](https://image.shutterstock.com/image-photo/color-sample-plates-industrial-design-260nw-601261265.jpg)
+
 **Why do we need master batch to make plastic medical devices?**
 
 **Master batch** has outstanding and flexible features that make it easier to make medical plastic products because the requirement for medical products are always high, especially raw materials supply. Unlike glass, metal or other ceramics, this material has numerous advantages such as easy handling, anti-fracture, low weight and design ability which is not too difficult for any production production process design.
