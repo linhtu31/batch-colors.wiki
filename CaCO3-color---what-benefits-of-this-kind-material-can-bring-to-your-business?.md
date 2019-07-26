@@ -1,4 +1,3 @@
-# CaCO3 color - How to invest in this kind of material successfully in your business?
 
 **[CaCO3 color](https://europlas.com.vn/product/pe-filler-masterbatch/)** is one of the most useful materials and it continue to become popular, so many companies have jump on to tear up this "lucrative pie". As for someone who first entered this field and want to use this material as your business solution, what do you need to do? Here are some basic knowledge before using the **CaCO3 color** to invest in your business.
 
